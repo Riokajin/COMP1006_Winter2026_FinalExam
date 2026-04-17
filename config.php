@@ -1,9 +1,9 @@
 <?php
 session_start();
 
-$dsn = "mysql:host=localhost;dbname=gallery;charset=utf8mb4";
-$user = "root";
-$pass = "";
+$dsn = "mysql:host=172.31.22.43;dbname=Adam100142217;charset=utf8mb4";
+$user = "Adam100142217";
+$pass = "AArOpsPfhZ";
 
 $pdo = new PDO($dsn, $user, $pass);
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
